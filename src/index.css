@@ -1,0 +1,20 @@
+@import "tailwindcss";
+/* Define custom color tokens */
+@theme {
+  --color-brand: #2563eb; /* blue */
+  --color-accent: #f59e0b; /* amber */
+  --color-bg: white;
+  --color-text: black;
+}
+
+/* Define a dark mode variant */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Dark mode theme overrides */
+.dark {
+  @theme {
+    --color-bg: #0f172a;
+    --color-text: #f1f5f9;
+    --color-brand: #3b82f6;
+  }
+}
